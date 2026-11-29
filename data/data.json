@@ -1900,11 +1900,11 @@
   },
   {
     "date": "2026-11-28",
-    "recovery_score": 0,
-    "hrv": 0.0,
-    "resting_hr": 0,
-    "sleep_duration_hrs": 2.11,
-    "sleep_performance": 9.0,
-    "daily_strain": 6.2480617
+    "recovery_score": 47.0,
+    "hrv": 39.873283,
+    "resting_hr": 81.0,
+    "sleep_duration_hrs": 7.74,
+    "sleep_performance": 63.0,
+    "daily_strain": 4.031128
   }
 ]
