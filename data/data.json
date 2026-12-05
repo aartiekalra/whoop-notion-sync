@@ -1954,11 +1954,11 @@
   },
   {
     "date": "2026-12-04",
-    "recovery_score": 23.0,
-    "hrv": 34.5308,
-    "resting_hr": 80.0,
-    "sleep_duration_hrs": 6.2,
-    "sleep_performance": 67.0,
-    "daily_strain": 4.808924
+    "recovery_score": 29.0,
+    "hrv": 38.35199,
+    "resting_hr": 81.0,
+    "sleep_duration_hrs": 8.39,
+    "sleep_performance": 70.0,
+    "daily_strain": 14.075414
   }
 ]
