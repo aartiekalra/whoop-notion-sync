@@ -2008,11 +2008,11 @@
   },
   {
     "date": "2026-12-10",
-    "recovery_score": 79.0,
-    "hrv": 62.70299,
-    "resting_hr": 65.0,
-    "sleep_duration_hrs": 8.25,
-    "sleep_performance": 91.0,
-    "daily_strain": 5.6031165
+    "recovery_score": 86.0,
+    "hrv": 68.2329,
+    "resting_hr": 63.0,
+    "sleep_duration_hrs": 8.07,
+    "sleep_performance": 96.0,
+    "daily_strain": 7.6046968
   }
 ]
