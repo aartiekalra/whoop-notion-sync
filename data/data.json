@@ -2152,11 +2152,11 @@
   },
   {
     "date": "2026-12-26",
-    "recovery_score": 51.0,
-    "hrv": 49.404636,
-    "resting_hr": 74.0,
-    "sleep_duration_hrs": 7.39,
-    "sleep_performance": 84.0,
-    "daily_strain": 12.50988
+    "recovery_score": 65.0,
+    "hrv": 59.68776,
+    "resting_hr": 70.0,
+    "sleep_duration_hrs": 9.12,
+    "sleep_performance": 94.0,
+    "daily_strain": 5.7226934
   }
 ]
