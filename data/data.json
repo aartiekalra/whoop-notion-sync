@@ -2185,5 +2185,14 @@
     "sleep_duration_hrs": 7.8,
     "sleep_performance": 77.0,
     "daily_strain": 7.6347294
+  },
+  {
+    "date": "2026-12-30",
+    "recovery_score": 75.0,
+    "hrv": 66.56046,
+    "resting_hr": 66.0,
+    "sleep_duration_hrs": 7.8,
+    "sleep_performance": 77.0,
+    "daily_strain": 7.861524
   }
 ]
